@@ -1,0 +1,3 @@
+This is my personal website buit using next.js. It showcases my resume, projects and certifications on my personal domain. Hosted on AWS - using Route 53 and ...
+
+!!Work In Progess!!
